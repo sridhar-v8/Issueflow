@@ -1,6 +1,6 @@
 # Phase 3B completion summary
 
-Phase 3B database implementation is complete on Supabase project Issuetrack (`qhtplchdierixlmyagbp`, production, `ap-northeast-2`). Application development can proceed. Live concurrent-session verification is deferred. Nothing in this step was committed, pushed, or merged.
+Phase 3B database implementation is complete on Supabase project Issuetrack (`qhtplchdierixlmyagbp`, production, `ap-northeast-2`). Application development can proceed. Live concurrent-session verification is deferred. Phase 3B changes are committed and pushed in [PR #3](https://github.com/sridhar-v8/Issueflow/pull/3). The pull request has not yet been merged.
 
 ## Applied database
 
